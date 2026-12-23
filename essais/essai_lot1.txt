@@ -1,0 +1,319 @@
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1156
+load:0x40078000,len:11456
+ho 0 tail 12 room 4
+load:0x40080400,len:2972
+entry 0x400805dc
+
+=== Cycle 1 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+NTP : echec (les mesures seront horodatees a la reception)
+MQTT : envoye (1 mesures, 50 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 13404 ms. Deep sleep 10 s.
+
+=== Cycle 2 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 5070 ms. Deep sleep 10 s.
+
+=== Cycle 3 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4083 ms. Deep sleep 10 s.
+
+=== Cycle 4 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4074 ms. Deep sleep 10 s.
+
+=== Cycle 5 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4175 ms. Deep sleep 10 s.
+
+=== Cycle 6 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4025 ms. Deep sleep 10 s.
+
+=== Cycle 7 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3939 ms. Deep sleep 10 s.
+
+=== Cycle 8 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4058 ms. Deep sleep 10 s.
+
+=== Cycle 9 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3808 ms. Deep sleep 10 s.
+
+=== Cycle 10 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3774 ms. Deep sleep 10 s.
+
+=== Cycle 11 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 5724 ms. Deep sleep 10 s.
+
+=== Cycle 12 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4142 ms. Deep sleep 10 s.
+
+=== Cycle 13 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4140 ms. Deep sleep 10 s.
+
+=== Cycle 14 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4474 ms. Deep sleep 10 s.
+
+=== Cycle 15 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4307 ms. Deep sleep 10 s.
+
+=== Cycle 16 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4325 ms. Deep sleep 10 s.
+
+=== Cycle 17 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4582 ms. Deep sleep 10 s.
+
+=== Cycle 18 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3930 ms. Deep sleep 10 s.
+
+=== Cycle 19 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3963 ms. Deep sleep 10 s.
+
+=== Cycle 20 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4214 ms. Deep sleep 10 s.
+
+=== Cycle 21 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 7064 ms. Deep sleep 10 s.
+
+=== Cycle 22 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4681 ms. Deep sleep 10 s.
+
+=== Cycle 23 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3997 ms. Deep sleep 10 s.
+
+=== Cycle 24 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3983 ms. Deep sleep 10 s.
+
+=== Cycle 25 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3882 ms. Deep sleep 10 s.
+
+=== Cycle 26 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3964 ms. Deep sleep 10 s.
+
+=== Cycle 27 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4015 ms. Deep sleep 10 s.
+
+=== Cycle 28 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3979 ms. Deep sleep 10 s.
+
+=== Cycle 29 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3834 ms. Deep sleep 10 s.
+
+=== Cycle 30 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3915 ms. Deep sleep 10 s.
+
+=== Cycle 31 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4831 ms. Deep sleep 10 s.
+
+=== Cycle 32 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3983 ms. Deep sleep 10 s.
+
+=== Cycle 33 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4047 ms. Deep sleep 10 s.
+
+=== Cycle 34 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3982 ms. Deep sleep 10 s.
+
+=== Cycle 35 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3982 ms. Deep sleep 10 s.
+
+=== Cycle 36 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3734 ms. Deep sleep 10 s.
+
+=== Cycle 37 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3762 ms. Deep sleep 10 s.
+
+=== Cycle 38 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3881 ms. Deep sleep 10 s.
+
+=== Cycle 39 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3864 ms. Deep sleep 10 s.
+
+=== Cycle 40 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3768 ms. Deep sleep 10 s.
+
+=== Cycle 41 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 6253 ms. Deep sleep 10 s.
+
+=== Cycle 42 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3804 ms. Deep sleep 10 s.
+
+=== Cycle 43 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3821 ms. Deep sleep 10 s.
+
+=== Cycle 44 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3637 ms. Deep sleep 10 s.
+
+=== Cycle 45 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3669 ms. Deep sleep 10 s.
+
+=== Cycle 46 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3868 ms. Deep sleep 10 s.
+
+=== Cycle 47 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3769 ms. Deep sleep 10 s.
+
+=== Cycle 48 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 3920 ms. Deep sleep 10 s.
+
+=== Cycle 49 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4136 ms. Deep sleep 10 s.
+
+=== Cycle 50 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 4263 ms. Deep sleep 10 s.
+
+=== Cycle 51 (tampon 0/1) ===
+Mesure : 16.3 C, 45.5 %, lux=1407, vbat=3.962 V
+Envoi du lot...
+MQTT : envoye (1 mesures, 66 octets) -> supcom-nour-4827/station1/data
+Eveille pendant 5990 ms. Deep sleep 10 s.
